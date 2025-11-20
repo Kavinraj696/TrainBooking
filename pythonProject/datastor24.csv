@@ -1,0 +1,15 @@
+erode,coimbatore,12675,2S-Second sitting,726111,kavin,19,MALE,2,['02/01/2025'],Tue Dec  3 00:05:55 2024
+erode,salem,12676,2S-Second sitting,477026,kavin,19,MALE,1,['01/01/2025'],Tue Dec  3 00:09:46 2024
+salem,erode,12676,2S-Second sitting,425238,kavin,19,MALE,1,['01/01/2025'],Tue Dec  3 00:09:57 2024
+salem,erode,12675,2S-Second sitting,845066,kavin,19,MALE,1,['01/01/2025'],Tue Dec  3 00:10:00 2024
+thanjavur,tambaram,20691,2S-Second sitting,817781,ka,19,MALE,1,['01/01/2025'],Tue Dec  3 00:17:45 2024
+tambaram,madurai,16127,2S-Second sitting,467044,k,19,MALE,1,['01/01/2025'],Tue Dec  3 00:22:26 2024
+tambaram,madurai,16127,2S-Second sitting,445106,k,19,MALE,1,['01/01/2025'],Tue Dec  3 10:42:17 2024
+madurai,tambaram,16127,2S-Second sitting,754554,k,19,MALE,1,['01/01/2025'],Tue Dec  3 10:43:53 2024
+erode,salem,12672,2S-Second sitting,788804,kavin,19,MALE,1,['01/01/2025'],Tue Dec  3 14:43:33 2024
+coimbatore,tirupur,20644,1st AC,564074,karthick,19,MALE,1,['07/12/2024'],"Tue,03 Dec 2024 15:24:56"
+tirupur,coimbatore,12675,1st AC,633845,karthick,19,MALE,3,['09/12/2024'],"Tue,03 Dec 2024 15:28:11"
+coimbatore,tirupur,12680,2S-Second sitting,571255,angu,19,MALE,1,['01/01/2025'],"Mon,09 Dec 2024 11:37:15"
+madurai,tambaram,16128,SL-Sleeper,555868,pranavbala,18,male,1,['15/01/2025'],"Wed,11 Dec 2024 10:35:43"
+coimbatore,erode,12680,2S-Second sitting,476205,hi,76,male,1,['15/01/2025'],"Wed,11 Dec 2024 10:42:58"
+coimbatore,katpadi,12676,1st AC,456288,pranav,18,male,1,['16/01/2025'],"Wed,11 Dec 2024 10:59:11"
